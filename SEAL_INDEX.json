@@ -1,0 +1,17 @@
+{
+ "seals": {
+  "e464-truth-maintenance-2026-11-28": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e464-truth-maintenance-2026-11-28/",
+   "decision_id": "fd_dc3ef36d66c3491bb155d116",
+   "ip_flagged": 0,
+   "merkle_root": "5f287ab92412b04212471bc2c40baf5cf41c9d28cf96ca5685e5b5026bcf9001",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000000791",
+   "seal_number": 791,
+   "sealed_at": "2026-11-28T16:29:13Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry restored from the signed seal file)"
+  }
+ }
+}

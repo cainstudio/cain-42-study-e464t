@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e464-truth-maintenance-2026-11-28",
+  "seal": "OMEGA-000000791",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-28T16:29:13Z",
+  "sealed_merkle_root": "5f287ab92412b04212471bc2c40baf5cf41c9d28cf96ca5685e5b5026bcf9001",
+  "root_matches": true,
+  "study_verdict": "TRUTH_MAINTENANCE_VERIFICATION_SUPPORTED"
+ }
+]
